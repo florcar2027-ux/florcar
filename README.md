@@ -1,5 +1,17 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Configuración del formulario de cotización
+
+El formulario envía solicitudes mediante Gmail desde el remitente configurado en `app/site-config.ts`.
+
+1. Activa la verificación en dos pasos en la cuenta `florcar2027@gmail.com`.
+2. Crea una contraseña de aplicación en <https://myaccount.google.com/apppasswords>.
+3. Copia `.env.example` a `.env` si todavía no existe.
+4. Define `GMAIL_APP_PASSWORD` en `.env` con los 16 caracteres de la contraseña de aplicación.
+5. Reinicia el servidor de Next.js después de cambiar `.env`.
+
+No uses la contraseña normal de Gmail ni publiques `GMAIL_APP_PASSWORD` en Git.
+
 ## Getting Started
 
 First, run the development server:

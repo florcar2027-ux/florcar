@@ -75,7 +75,7 @@ export default function SiteHeader() {
             <Image
               alt="Transporte Florcar SpA"
               className="brand-logo"
-              height={141}
+              height={159}
               priority
               src="/florcar-logo.jpeg"
               width={318}

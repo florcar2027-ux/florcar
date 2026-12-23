@@ -31,7 +31,7 @@ export default function SiteFooter() {
             <Image
               alt="Transporte Florcar SpA"
               className="footer-logo"
-              height={141}
+              height={159}
               src="/florcar-logo.jpeg"
               width={318}
             />

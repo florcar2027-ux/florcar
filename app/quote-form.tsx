@@ -58,7 +58,9 @@ export default function QuoteForm() {
         error instanceof Error ? error.message : "Error desconocido",
       );
       setIsError(true);
-      setMessage("No se pudo conectar para enviar tu solicitud. Inténtalo nuevamente.");
+      setMessage(
+        "Necesitas conexión a Internet para enviar tu solicitud. Inténtalo nuevamente cuando estés en línea.",
+      );
     } finally {
       setIsSending(false);
     }

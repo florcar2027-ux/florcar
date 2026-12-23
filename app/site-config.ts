@@ -1,10 +1,10 @@
 export const florcarContact = {
-  phone: "",
+  phone: "+56 9 6174 1311",
   whatsapp: "+56 9 6174 1311",
   email: "florcar2027@gmail.com",
-  address: "",
-  hours: "",
-  coverage: "",
+  address: "Santiago, Chile",
+  hours: "Lunes a viernes: 9:00 - 18:00",
+  coverage: "Chile",
 };
 
 export const florcarServices = [

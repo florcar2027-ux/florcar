@@ -1,9 +1,10 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist } from "next/font/google";
 import Script from "next/script";
 import SiteFooter from "./site-footer";
 import SiteHeader from "./site-header";
 import MobileBottomBar from "./mobile-bottom-bar";
+import PwaSupport from "./pwa-support";
 import WhatsAppFloat from "./whatsapp-float";
 import "./globals.css";
 
@@ -19,6 +20,24 @@ export const metadata: Metadata = {
   },
   description:
     "Florcar ofrece soluciones de transporte de carga y fletes para particulares y empresas. Solicita una cotización y coordinemos tu próximo traslado.",
+  manifest: "/manifest.webmanifest",
+  icons: {
+    apple: [
+      {
+        url: "/icons/apple-touch-icon.png",
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
+  },
+  appleWebApp: {
+    capable: true,
+    title: "Florcar",
+    statusBarStyle: "default",
+  },
+  other: {
+    "apple-mobile-web-app-capable": "yes",
+  },
   keywords: [
     "transporte de carga",
     "fletes",
@@ -38,6 +57,13 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#122b54",
+  viewportFit: "cover",
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="es" className={geistSans.variable} suppressHydrationWarning>
@@ -48,6 +74,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           strategy="beforeInteractive"
         />
         <SiteHeader />
+        <PwaSupport />
         {children}
         <SiteFooter />
         <MobileBottomBar />

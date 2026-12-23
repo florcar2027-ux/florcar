@@ -1,5 +1,13 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Aplicación web progresiva
+
+Florcar incluye un manifiesto, iconos de instalación, un service worker y una página de respaldo sin conexión. La instalación y el service worker requieren HTTPS; `localhost` también está permitido durante el desarrollo. El formulario de cotización requiere conexión a Internet y sus solicitudes no se guardan en caché.
+
+- **Android (Chrome):** abre el sitio, pulsa **Instalar app** cuando aparezca el aviso o usa **⋮ > Instalar aplicación**.
+- **iPhone y iPad (Safari):** pulsa **Compartir > Añadir a pantalla de inicio**.
+- Sin conexión, se pueden consultar las páginas públicas guardadas; las cotizaciones y los enlaces externos requieren Internet.
+
 ## Configuración del formulario de cotización
 
 El formulario envía solicitudes mediante Gmail desde el remitente configurado en `app/site-config.ts`.
